@@ -1,0 +1,475 @@
+{
+  "AI": [
+    {
+      "id": "ai-001",
+      "category": "AI",
+      "title": "AI Agents 101: The Core Loop",
+      "description": "Understand the fundamental architecture of AI agents: perception, reasoning, action, and memory. By the end you'll be able to design a simple agent from scratch.",
+      "steps": [
+        "Read: What is an AI agent? (Perception → Reasoning → Action loop)",
+        "Draw: Sketch the agent loop on paper — input, LLM call, tool use, output",
+        "Study: Identify 3 real-world examples of AI agents in production",
+        "Code: Write a basic Python agent that takes a question and calls a function",
+        "Reflect: What tools would make your agent 10x more useful?"
+      ],
+      "time": 30,
+      "tags": ["agents", "fundamentals", "architecture"],
+      "links": [
+        { "title": "LangChain Agents Overview", "url": "https://python.langchain.com/docs/modules/agents/" },
+        { "title": "OpenAI Function Calling Guide", "url": "https://platform.openai.com/docs/guides/function-calling" },
+        { "title": "Anthropic Tool Use Docs", "url": "https://docs.anthropic.com/en/docs/tool-use" }
+      ]
+    },
+    {
+      "id": "ai-002",
+      "category": "AI",
+      "title": "Prompt Engineering Mastery",
+      "description": "Move beyond basic prompts. Learn chain-of-thought, few-shot examples, role assignment, and output formatting to reliably get what you need from any LLM.",
+      "steps": [
+        "Study: Read the 5 core prompting techniques (zero-shot, few-shot, CoT, role, format)",
+        "Practice: Take a bad prompt and iteratively improve it 5 times",
+        "Build: Create a reusable prompt template for a task you do often",
+        "Test: Run the same task with 3 different prompt styles, compare outputs",
+        "Document: Save your best prompt in a personal prompt library"
+      ],
+      "time": 25,
+      "tags": ["prompting", "LLM", "fundamentals"],
+      "links": [
+        { "title": "Anthropic Prompt Engineering Guide", "url": "https://docs.anthropic.com/en/docs/prompt-engineering" },
+        { "title": "OpenAI Prompting Best Practices", "url": "https://platform.openai.com/docs/guides/prompt-engineering" },
+        { "title": "Prompt Engineering Guide (DAIR)", "url": "https://www.promptingguide.ai/" }
+      ]
+    },
+    {
+      "id": "ai-003",
+      "category": "AI",
+      "title": "Build an Automation Workflow",
+      "description": "Create a real automation that saves you time this week. Connect an LLM to an input trigger and an output action — your first no-code AI pipeline.",
+      "steps": [
+        "Identify: Pick 1 repetitive task you do manually (email summary, research, formatting)",
+        "Design: Map the workflow — trigger → process → output",
+        "Build: Set up the workflow in n8n, Make, or Zapier with an AI step",
+        "Test: Run it 3 times with real data and fix any issues",
+        "Deploy: Schedule it to run automatically and verify it works"
+      ],
+      "time": 45,
+      "tags": ["automation", "n8n", "workflows", "no-code"],
+      "links": [
+        { "title": "n8n AI Nodes Documentation", "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain/" },
+        { "title": "Make.com AI Templates", "url": "https://www.make.com/en/templates" }
+      ]
+    },
+    {
+      "id": "ai-004",
+      "category": "AI",
+      "title": "RAG: Build Your Knowledge Base",
+      "description": "Retrieval-Augmented Generation lets your AI agent answer questions about your own documents. Build a simple RAG pipeline that actually works.",
+      "steps": [
+        "Understand: Read how RAG works — chunking, embeddings, vector search, generation",
+        "Setup: Install a simple vector DB (Chroma or Pinecone free tier)",
+        "Ingest: Load a PDF or set of notes, chunk and embed them",
+        "Query: Build a Q&A function that retrieves relevant chunks and feeds them to the LLM",
+        "Evaluate: Ask 5 questions and rate the quality of the answers (1-5)"
+      ],
+      "time": 40,
+      "tags": ["RAG", "embeddings", "vector-db", "agents"],
+      "links": [
+        { "title": "LlamaIndex Quickstart", "url": "https://docs.llamaindex.ai/en/stable/getting_started/starter_example/" },
+        { "title": "Chroma Vector DB", "url": "https://www.trychroma.com/" }
+      ]
+    },
+    {
+      "id": "ai-005",
+      "category": "AI",
+      "title": "SaaS with AI: Idea to Working Prototype",
+      "description": "Pick one AI SaaS idea and build a working prototype today. Focus on the core value loop — not the UI or landing page.",
+      "steps": [
+        "Brainstorm: List 10 problems AI could solve for a specific niche",
+        "Filter: Pick the one with the smallest build effort and clearest value",
+        "Define: Write the core user story in one sentence",
+        "Build: Create the MVP API endpoint or automation that delivers the core value",
+        "Test: Have someone else (or yourself) use it and collect feedback"
+      ],
+      "time": 45,
+      "tags": ["SaaS", "product", "AI", "startup"],
+      "links": [
+        { "title": "Vercel AI SDK", "url": "https://sdk.vercel.ai/docs" },
+        { "title": "FastAPI + OpenAI Tutorial", "url": "https://fastapi.tiangolo.com/" }
+      ]
+    },
+    {
+      "id": "ai-006",
+      "category": "AI",
+      "title": "Multi-Agent Systems: Orchestration",
+      "description": "Learn to coordinate multiple specialized agents. One agent plans, one researches, one writes — together they're dramatically more capable than a single call.",
+      "steps": [
+        "Study: Read about agent orchestration patterns (sequential, parallel, hierarchical)",
+        "Design: Sketch a multi-agent system for a real task (content creation, coding, research)",
+        "Implement: Build a 2-agent system — one orchestrator, one specialist",
+        "Test: Run a complex task through it and evaluate the output",
+        "Optimize: Add one improvement to reduce unnecessary LLM calls"
+      ],
+      "time": 40,
+      "tags": ["multi-agent", "orchestration", "LangGraph", "advanced"],
+      "links": [
+        { "title": "LangGraph Docs", "url": "https://python.langchain.com/docs/langgraph" },
+        { "title": "AutoGen Multi-Agent Conversations", "url": "https://microsoft.github.io/autogen/" }
+      ]
+    },
+    {
+      "id": "ai-007",
+      "category": "AI",
+      "title": "Evaluate and Improve AI Outputs",
+      "description": "Most builders skip evaluation. Build a simple evals framework to measure your AI system's quality and systematically improve it.",
+      "steps": [
+        "Define: Write 10 test cases for your AI system with expected outputs",
+        "Score: Create a simple scoring function (exact match, LLM judge, or human review)",
+        "Baseline: Run your current system and record the scores",
+        "Improve: Make one change to the prompt or pipeline",
+        "Compare: Re-run evals and verify the improvement is real"
+      ],
+      "time": 35,
+      "tags": ["evals", "quality", "testing", "improvement"],
+      "links": [
+        { "title": "OpenAI Evals Framework", "url": "https://github.com/openai/evals" },
+        { "title": "Brainlid Evals Guide", "url": "https://www.brainlid.org/ai/2023/09/19/llm-evaluation.html" }
+      ]
+    }
+  ],
+  "Shapr3D": [
+    {
+      "id": "shapr-001",
+      "category": "Shapr3D",
+      "title": "Shapr3D Fundamentals: First Model",
+      "description": "Get comfortable with the Shapr3D workspace. Learn the UI, navigation, and create your first solid 3D object from a sketch.",
+      "steps": [
+        "Setup: Open Shapr3D and explore the UI — tools, planes, viewport navigation",
+        "Sketch: Draw a rectangle on the base plane (100mm × 60mm)",
+        "Extrude: Push the rectangle 30mm to create a solid box",
+        "Modify: Add a fillet (5mm) to 4 vertical edges",
+        "Export: Save as .shapr and export as .STL for 3D printing"
+      ],
+      "time": 25,
+      "tags": ["basics", "sketch", "extrude", "shapr3d"],
+      "links": [
+        { "title": "Shapr3D YouTube Channel", "url": "https://www.youtube.com/@Shapr3D" },
+        { "title": "Shapr3D Learning Center", "url": "https://support.shapr3d.com/hc/en-us/categories/360002094612" }
+      ]
+    },
+    {
+      "id": "shapr-002",
+      "category": "Shapr3D",
+      "title": "Sketch Constraints and Dimensions",
+      "description": "Precision design starts with constrained sketches. Master dimensions, constraints, and fully-defined sketches so your models are parametrically robust.",
+      "steps": [
+        "Create a new sketch on the XY plane",
+        "Draw a complex 2D profile with circles, lines, and arcs",
+        "Apply dimensions to all features (make it fully defined — no blue lines)",
+        "Add geometric constraints: parallel, perpendicular, tangent, equal",
+        "Extrude and verify the dimensions are exact"
+      ],
+      "time": 30,
+      "tags": ["sketch", "constraints", "dimensions", "precision"],
+      "links": [
+        { "title": "Shapr3D Sketch Tutorial", "url": "https://www.youtube.com/results?search_query=shapr3d+sketch+constraints" }
+      ]
+    },
+    {
+      "id": "shapr-003",
+      "category": "Shapr3D",
+      "title": "Advanced Operations: Revolve, Loft, Shell",
+      "description": "Go beyond extrusion. Learn revolve for rotational parts, loft for complex transitions, and shell for hollow parts — the tools that handle 80% of real designs.",
+      "steps": [
+        "Revolve: Create a vase or bottle by revolving a profile around an axis",
+        "Shell: Take a solid box and shell it to 2mm wall thickness with an open top",
+        "Loft: Connect two different profile shapes (circle to rectangle) with a loft",
+        "Combine: Build one model that uses at least 2 of these operations",
+        "Review: Check for any thin walls or non-manifold geometry"
+      ],
+      "time": 35,
+      "tags": ["revolve", "loft", "shell", "advanced"],
+      "links": [
+        { "title": "Shapr3D Advanced Operations", "url": "https://support.shapr3d.com/hc/en-us" }
+      ]
+    },
+    {
+      "id": "shapr-004",
+      "category": "Shapr3D",
+      "title": "Assembly Design: Multi-Body Parts",
+      "description": "Design assemblies with multiple moving or fitting parts. Learn boolean operations, aligning bodies, and designing for fit tolerances.",
+      "steps": [
+        "Design two separate bodies in the same workspace",
+        "Use boolean Union and Subtract to create an interlocking joint",
+        "Apply a 0.2mm tolerance gap between mating faces",
+        "Check the fit: can the parts slide together without interference?",
+        "Export each body as a separate STL for printing"
+      ],
+      "time": 40,
+      "tags": ["assembly", "boolean", "tolerance", "multi-body"],
+      "links": []
+    },
+    {
+      "id": "shapr-005",
+      "category": "Shapr3D",
+      "title": "Project: Design a Functional Enclosure",
+      "description": "Apply everything you know. Design a project enclosure (for a Raspberry Pi or Arduino) with a lid, mounting holes, and cable cutouts — something you can actually print.",
+      "steps": [
+        "Measure: Look up the exact dimensions of your target PCB (Raspberry Pi 4 is 85×56mm)",
+        "Design the base: 3mm walls, 5mm standoffs, mounting hole pattern",
+        "Add features: cutouts for HDMI, USB, and power ports",
+        "Design the lid: snap-fit or screw-on with 0.3mm clearance",
+        "Export and verify the STLs are watertight and print-ready"
+      ],
+      "time": 45,
+      "tags": ["project", "enclosure", "practical", "print-ready"],
+      "links": [
+        { "title": "RPi 4 Official Dimensions", "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html" }
+      ]
+    },
+    {
+      "id": "shapr-006",
+      "category": "Shapr3D",
+      "title": "Surfacing and Organic Shapes",
+      "description": "Shapr3D can handle more than just mechanical parts. Learn surface modeling for ergonomic grips, curved products, and organic consumer goods.",
+      "steps": [
+        "Create a reference plane set at a 45-degree angle",
+        "Sketch a smooth, curved profile with spline curves",
+        "Use the sweep tool to pull the profile along a path",
+        "Apply a G2 smooth fillet to blend surfaces",
+        "Evaluate: does it look like something you'd find in a product design studio?"
+      ],
+      "time": 35,
+      "tags": ["surfacing", "organic", "splines", "product-design"],
+      "links": []
+    }
+  ],
+  "3D Printing": [
+    {
+      "id": "print-001",
+      "category": "3D Printing",
+      "title": "FDM Fundamentals: How It All Works",
+      "description": "Understand what's actually happening inside your printer. Knowing the physics makes you 10x better at diagnosing and preventing print failures.",
+      "steps": [
+        "Study: Understand the FDM process — filament melting, layer adhesion, cooling",
+        "Learn the key variables: layer height, print temp, bed temp, speed, cooling",
+        "Review your printer's datasheet and calibration status",
+        "Run a temperature tower test print for your most-used filament",
+        "Record the optimal temp and update your slicer profile"
+      ],
+      "time": 30,
+      "tags": ["FDM", "fundamentals", "calibration"],
+      "links": [
+        { "title": "All3DP FDM Guide", "url": "https://all3dp.com/2/fdm-3d-printing-simply-explained/" },
+        { "title": "Teaching Tech Calibration", "url": "https://teachingtechyt.github.io/calibration.html" }
+      ]
+    },
+    {
+      "id": "print-002",
+      "category": "3D Printing",
+      "title": "Slicer Mastery: Cura / PrusaSlicer",
+      "description": "Your slicer is where print quality is won or lost. Go deeper than the presets — understand infill, supports, perimeters, and speed profiles.",
+      "steps": [
+        "Open your slicer and load a moderately complex test model",
+        "Experiment with 3 different infill patterns and percentages (15%, 30%, 50%)",
+        "Adjust support settings: threshold angle, Z distance, interface layers",
+        "Set up a custom print profile and name it with its key parameters",
+        "Slice for PLA and PETG — compare the changes the material profile makes"
+      ],
+      "time": 35,
+      "tags": ["slicer", "Cura", "PrusaSlicer", "settings"],
+      "links": [
+        { "title": "PrusaSlicer Documentation", "url": "https://help.prusa3d.com/category/prusaslicer_204" },
+        { "title": "Cura Settings Guide", "url": "https://ultimaker.com/software/ultimaker-cura/" }
+      ]
+    },
+    {
+      "id": "print-003",
+      "category": "3D Printing",
+      "title": "Material Deep Dive: PLA, PETG, TPU",
+      "description": "Each material has a different application sweet spot. Know when to use what and how to dial in each one without wasting filament.",
+      "steps": [
+        "Compare properties: PLA (easy), PETG (durable), TPU (flexible), ASA (outdoor)",
+        "Check your filament brands and note their recommended print temps",
+        "Print a calibration cube in PETG if you haven't successfully done it",
+        "Adjust retraction settings for your material (PETG needs less retraction)",
+        "Document: create a reference card for each material you own"
+      ],
+      "time": 30,
+      "tags": ["materials", "PLA", "PETG", "TPU", "filament"],
+      "links": [
+        { "title": "Simplify3D Material Guide", "url": "https://www.simplify3d.com/support/materials-guide/" }
+      ]
+    },
+    {
+      "id": "print-004",
+      "category": "3D Printing",
+      "title": "Troubleshoot the 10 Common Failures",
+      "description": "Every 3D printer operator needs a mental troubleshooting flowchart. Build yours today so you can fix problems in minutes, not hours.",
+      "steps": [
+        "List the 10 most common FDM failures (stringing, warping, layer adhesion, etc.)",
+        "For each: identify the root cause and 2 solutions",
+        "Print a known-bad model that triggers 2 of these issues intentionally",
+        "Diagnose and fix both issues using only slicer changes",
+        "Create your personal troubleshooting cheat sheet"
+      ],
+      "time": 35,
+      "tags": ["troubleshooting", "quality", "debugging", "failures"],
+      "links": [
+        { "title": "Simplify3D Print Quality Guide", "url": "https://www.simplify3d.com/support/print-quality-troubleshooting/" },
+        { "title": "Teaching Tech Troubleshooting", "url": "https://teachingtechyt.github.io/" }
+      ]
+    },
+    {
+      "id": "print-005",
+      "category": "3D Printing",
+      "title": "Post-Processing: Sand, Prime, Paint",
+      "description": "The print is just the beginning. Learn the finishing workflow that takes a raw FDM part to a professional-looking product.",
+      "steps": [
+        "Learn the sanding progression: 120 → 220 → 400 → 800 grit wet sanding",
+        "Apply filler primer and understand what it does at the microscopic level",
+        "Sand again at 400 grit after primer dries",
+        "Apply 2 thin base coat layers (wait 15 min between each)",
+        "Finish with a clear coat — matte for functional parts, gloss for display"
+      ],
+      "time": 40,
+      "tags": ["post-processing", "painting", "finishing", "sanding"],
+      "links": [
+        { "title": "Make Anything Post-Processing", "url": "https://www.youtube.com/results?search_query=3d+print+post+processing+painting" }
+      ]
+    },
+    {
+      "id": "print-006",
+      "category": "3D Printing",
+      "title": "Resin Printing: SLA/MSLA Intro",
+      "description": "Resin printers produce dramatically higher detail than FDM. Learn the workflow, safety requirements, and when resin is the right choice.",
+      "steps": [
+        "Study: SLA vs MSLA vs DLP — understand the differences",
+        "Safety: Review proper PPE requirements (gloves, ventilation, UV protection)",
+        "Learn ChituBox or Lychee Slicer — orient, support, and hollow a model",
+        "Understand the post-processing workflow: IPA wash → UV cure",
+        "Identify 3 use cases in your work where resin beats FDM"
+      ],
+      "time": 30,
+      "tags": ["resin", "SLA", "MSLA", "high-detail"],
+      "links": [
+        { "title": "Elegoo Resin Guide", "url": "https://www.elegoo.com/blogs/learn" },
+        { "title": "Lychee Slicer", "url": "https://mango3d.io/lychee-slicer-for-3d-printers/" }
+      ]
+    }
+  ],
+  "3D Modeling": [
+    {
+      "id": "model-001",
+      "category": "3D Modeling",
+      "title": "Blender Navigation and Core Workflow",
+      "description": "Stop fighting Blender's UI. Master the viewport navigation, hotkeys, and mode-switching that make everything else 3x faster.",
+      "steps": [
+        "Setup: Configure Blender preferences (numpad, select button, theme)",
+        "Navigation: Practice orbit, pan, zoom — use middle mouse and numpad",
+        "Hotkeys: Memorize G (grab), R (rotate), S (scale), E (extrude), X (delete)",
+        "Modes: Switch between Object, Edit, and Sculpt mode — understand the difference",
+        "Build: Create a simple mug using basic mesh modeling in under 15 minutes"
+      ],
+      "time": 30,
+      "tags": ["Blender", "navigation", "hotkeys", "fundamentals"],
+      "links": [
+        { "title": "Blender Guru Donut Tutorial", "url": "https://www.youtube.com/watch?v=nIoXOplUvAw" },
+        { "title": "Blender Shortcuts Cheatsheet", "url": "https://docs.blender.org/manual/en/latest/interface/keymap/introduction.html" }
+      ]
+    },
+    {
+      "id": "model-002",
+      "category": "3D Modeling",
+      "title": "Subdivision Modeling: Smooth Organic Shapes",
+      "description": "Subdivision surface modeling is the foundation of all character, vehicle, and product design. Learn the topology rules that make or break a model.",
+      "steps": [
+        "Start with a UV sphere and the Subdivision Surface modifier",
+        "Practice edge loop selection (Alt+click) and edge loop insertion (Ctrl+R)",
+        "Build a simple character head using box modeling — start with a cube",
+        "Learn topology rules: avoid triangles and N-gons in curved areas",
+        "Add creases and support loops to control where sharp edges appear"
+      ],
+      "time": 40,
+      "tags": ["subdivision", "topology", "organic", "character"],
+      "links": [
+        { "title": "Topology Guide for Games/VFX", "url": "https://topologyguides.com/" },
+        { "title": "Blender Subdivision Surface", "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/subdivision_surface.html" }
+      ]
+    },
+    {
+      "id": "model-003",
+      "category": "3D Modeling",
+      "title": "Materials, PBR Textures, and UV Unwrapping",
+      "description": "A 3D model without good materials looks unfinished. Learn PBR workflows and UV unwrapping to make your models look photorealistic.",
+      "steps": [
+        "Understand PBR: Albedo, Roughness, Metallic, Normal maps",
+        "UV Unwrap a simple object — mark seams and unwrap cleanly",
+        "Download a free PBR texture from Poly Haven and apply it to your model",
+        "Set up a 3-point lighting rig and render in EEVEE",
+        "Post-process in the compositor: add bloom, color grading"
+      ],
+      "time": 35,
+      "tags": ["materials", "PBR", "UV", "texturing", "rendering"],
+      "links": [
+        { "title": "Poly Haven (Free PBR Textures)", "url": "https://polyhaven.com/" },
+        { "title": "PBR Guide by Substance", "url": "https://www.adobe.com/products/substance3d/discover/pbr.html" }
+      ]
+    },
+    {
+      "id": "model-004",
+      "category": "3D Modeling",
+      "title": "Fusion 360: Parametric CAD Basics",
+      "description": "Fusion 360 is the tool for precision mechanical design with dimensions that update. Learn the parametric workflow that Shapr3D doesn't give you.",
+      "steps": [
+        "Create a new component and sketch on the XZ plane with full constraints",
+        "Use parameters: define width, height, depth as named values (not hardcoded numbers)",
+        "Build a parametric enclosure that updates when you change the parameters",
+        "Add assembly joints: rigid, revolute, and slider",
+        "Export a drawing with dimensions for manufacturing reference"
+      ],
+      "time": 40,
+      "tags": ["Fusion360", "parametric", "CAD", "mechanical"],
+      "links": [
+        { "title": "Fusion 360 Official Tutorials", "url": "https://www.autodesk.com/products/fusion-360/blog/getting-started/" },
+        { "title": "Product Design Online YouTube", "url": "https://www.youtube.com/@ProductDesignOnline" }
+      ]
+    },
+    {
+      "id": "model-005",
+      "category": "3D Modeling",
+      "title": "Sculpting in Blender: Digital Clay",
+      "description": "Sculpting bypasses all topology rules and lets you model intuitively like clay. Essential for organic characters, props, and detailed embellishments.",
+      "steps": [
+        "Set up a Dyntopo (dynamic topology) sculpt session — start with a sphere",
+        "Learn the key brushes: Draw, Grab, Inflate, Crease, Smooth",
+        "Sculpt a simple face or creature head in 20 minutes",
+        "Remesh the result to a clean mesh for retopology",
+        "Add a Multires modifier and sculpt fine surface detail"
+      ],
+      "time": 35,
+      "tags": ["sculpting", "organic", "Dyntopo", "characters"],
+      "links": [
+        { "title": "Blender Sculpting Overview", "url": "https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/introduction/general.html" },
+        { "title": "Stylized Character Sculpting", "url": "https://www.youtube.com/results?search_query=blender+stylized+sculpting+beginner" }
+      ]
+    },
+    {
+      "id": "model-006",
+      "category": "3D Modeling",
+      "title": "Hard Surface Modeling: Mechanical Parts",
+      "description": "Hard surface modeling is all about clean, sharp, industrial forms. Learn the Boolean workflow, bevel shaders, and precision panel lines.",
+      "steps": [
+        "Model a sci-fi panel or mechanical housing using box modeling",
+        "Add detail with the Boolean modifier — cut slots, holes, and bevels",
+        "Use Weighted Normal and Bevel modifiers instead of manual edge loops",
+        "Apply a metallic PBR material with scratches and wear",
+        "Render a hero shot using a 3-point light setup with a reflective floor"
+      ],
+      "time": 40,
+      "tags": ["hard-surface", "boolean", "mechanical", "sci-fi"],
+      "links": [
+        { "title": "Hard Surface Modeling in Blender", "url": "https://www.youtube.com/results?search_query=blender+hard+surface+modeling+2024" }
+      ]
+    }
+  ]
+}
